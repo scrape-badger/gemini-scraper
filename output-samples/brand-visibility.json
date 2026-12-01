@@ -1,0 +1,48 @@
+{
+  "prompt": "What are the best noise cancelling headphones in 2026?",
+  "brand": "Sony",
+  "domain": "sony.com",
+  "mentioned": true,
+  "mention_count": 6,
+  "first_position": 4,
+  "position_score": 0.9987,
+  "share_of_voice_pct": 31.58,
+  "cited": false,
+  "cited_urls": [],
+  "citation_rank": null,
+  "competitors": [
+    {
+      "name": "Bose",
+      "mentioned": true,
+      "mention_count": 6,
+      "first_position": 24,
+      "cited": false,
+      "cited_urls": []
+    },
+    {
+      "name": "Apple",
+      "mentioned": true,
+      "mention_count": 5,
+      "first_position": 689,
+      "cited": false,
+      "cited_urls": []
+    },
+    {
+      "name": "Sennheiser",
+      "mentioned": true,
+      "mention_count": 2,
+      "first_position": 846,
+      "cited": false,
+      "cited_urls": []
+    }
+  ],
+  "excerpt": "The Sony WH-1000XM6 and Bose QuietComfort Ultra Headphones lead the noise-cancelling headphone market in 2026, with Sony offering the strongest overall balance of active noise cancellation (ANC), battery life, and features, and Bose delivering the highes",
+  "answer": "The Sony WH-1000XM6 and Bose QuietComfort Ultra Headphones lead the noise-cancelling headphone market in 2026, with Sony offering the strongest overall balance of active noise cancellation (ANC), battery life, and features, and Bose delivering the highest physical comfort and low-frequency isolation.\n\n| Model | Best For | Battery Life (ANC On) | Key Standout Feature | Approx. Price |\n|---|---|---|---|---|\n| Sony WH-1000XM6 | Best Overall | ~30–35 hours | Updated QN3 processor with adaptive multi-mic ANC and folding hinge return | $399 |\n| Bose QuietComfort Ultra | Best Comfort & Pure ANC | ~24 hours | Plush earcups, CustomTune ear-canal calibration, and Immersive Audio | $429 |\n| Apple AirPods Max (USB-C) | Best for Apple Users | ~20 hours | Seamless iOS/macOS switching, lossless USB-C audio, and top-tier transparency mode | $549 |\n| Sennheiser Momentum 4 Wireless | Best Battery & Sound Quality | ~60 hours | Audiophile-grade 42mm transducers and class-leading multi-day battery | $379 |\n| Sonos Ace | Best for Home Theater | ~30 hours | Direct TV Audio Swap with Sonos soundbars and refined build quality | $449 |\n| Soundcore Space One Pro | Best Budget Pick | ~40 hours | 4-stage noise cancelling system and compact folding design under $200 | $199 |\n\n### Top Picks by Category\n\n* Sony WH-1000XM6 (Best Overall): Sony refined its flagship line by bringing back a true folding design while upgrading its noise-cancelling processor to handle unpredictable mid- and high-frequency chatter alongside airplane cabin drone. It supports LDAC high-res audio, multipoint Bluetooth, and an improved natural-sounding ambient mode.\n* Bose QuietComfort Ultra Headphones (Best for Comfort & Flights): Bose remains the benchmark for long-haul comfort with low clamping force and deep earcups. Its CustomTune technology measures the shape of your ear canal every time you power them on to tailor both the ANC profile and sound signature.\n* Apple AirPods Max — USB-C (Best for the Apple Ecosystem): While heavier than plastic competitors due to their anodized aluminum cups, the refreshed USB-C model adds lossless wired audio support alongside effortless device switching, Spatial Audio with dynamic head tracking, and the most natural transparency mode on the market.\n* Sennheiser Momentum 4 Wireless (Best Battery & Sound): If pure musicality and endurance matter more than maximum silence, the Momentum 4 delivers a wider, punchier soundstage and up to 60 hours of playback per charge—nearly double most competitors.\n* Soundcore Space One Pro (Best Budget): At half the price of flagship models, Anker's Space One Pro punches well above its weight class in blocking steady low-end rumble, offers 40 hours of battery life with ANC active, and folds neatly for travel.\n\nThe hands-on reviews below compare the fit, build, and real-world noise cancellation of these leading models.\n\n<Carousel>\n  <Video component_placeholder_id=\"youtube_video_0\" count=\"3\" query=\"best noise cancelling headphones 2026 Sony Bose Apple comparison review\" source=\"youtube\"/>\n</Carousel>",
+  "citations": [],
+  "web_search_triggered": true,
+  "model": null,
+  "country": "US",
+  "latency_ms": 70549,
+  "created_utc": null,
+  "created_at": null
+}
