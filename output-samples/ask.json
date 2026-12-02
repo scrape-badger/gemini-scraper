@@ -1,14 +1,63 @@
 {
   "prompt": "What are the best noise cancelling headphones in 2026?",
-  "answer": "The Sony WH-1000XM6 and Bose QuietComfort Ultra Headphones lead the noise-cancelling headphone market in 2026, with Sony offering the best overall balance of features and battery life, and Bose delivering unmatched active noise cancellation (ANC) and comfort.\n\n| Model | Best For | Battery Life (ANC On) | Approx. Price | Key Standout Feature |\n| :--- | :--- | :--- | :--- | :--- |\n| Sony WH-1000XM6 | Best Overall | 35–40 hours | $399 | Upgraded QN2e/V2 processor; folding hinge returns |\n| Bose QuietComfort Ultra | Best Noise Cancellation & Comfort | 24 hours | $429 | Class-leading silence; Immersive Audio spatial mode |\n| Apple AirPods Max (USB-C) | Apple Ecosystem Users | 20 hours | $549 | Seamless device switching; unmatched transparency mode |\n| Sennheiser Momentum 4 | Battery Life & Sound Quality | 60 hours | $349 | Audiophile-grade tuning; massive multi-day battery |\n| Bowers & Wilkins Px7 S2e | Luxury Build & Clarity | 30 hours | $399 | Premium fabric/aluminum finish; detailed soundstage |\n| Anker Soundcore Space One Pro | Best Budget / Value | 40 hours | $199 | Collapsible FlexiCurve design; strong ANC under $200 |\n\n---\n\n### Top Picks Breakdown\n\n*   Sony WH-1000XM6 (Best Overall): Sony refined its flagship formula by reintroducing a foldable design while boosting high-frequency noise suppression. It supports multipoint Bluetooth, <Expansion term=\"LDAC\">Sony's high-resolution Bluetooth audio codec.</Expansion>, and adaptive sound control that adjusts ANC based on your location and activity.\n*   Bose QuietComfort Ultra (Best Pure ANC): If your top priority is erasing airplane cabin roar or office chatter, Bose remains the gold standard. Its lightweight clamping force makes it the easiest pair to wear on long-haul flights, though its 24-hour battery trails Sony and Sennheiser.\n*   Apple AirPods Max USB-C (Best for iPhone/Mac): While heavier than plastic competitors and still lacking a true power-off button, the USB-C AirPods Max offer effortless ecosystem pairing, spatial audio with head tracking, and the most natural-sounding transparency mode on the market.\n*   Sennheiser Momentum 4 Wireless (Best Battery & Sound): With a staggering 60-hour battery life, you only need to charge these once or twice a month. Their neutral, punchy acoustic profile outperforms Sony and Bose for pure music listening, though the ANC is a step behind Bose.\n*   Anker Soundcore Space One Pro (Best Value): At half the price of flagship models, Soundcore delivers roughly 85% of their noise-cancelling performance, an ultra-compact folding mechanism, and customizable EQ settings via its companion app.",
-  "answer_markdown": "The **Sony WH-1000XM6** and **Bose QuietComfort Ultra Headphones** lead the noise-cancelling headphone market in 2026, with Sony offering the best overall balance of features and battery life, and Bose delivering unmatched active noise cancellation (ANC) and comfort.\n\n| Model | Best For | Battery Life (ANC On) | Approx. Price | Key Standout Feature |\n| :--- | :--- | :--- | :--- | :--- |\n| **Sony WH-1000XM6** | Best Overall | 35–40 hours | $399 | Upgraded QN2e/V2 processor; folding hinge returns |\n| **Bose QuietComfort Ultra** | Best Noise Cancellation & Comfort | 24 hours | $429 | Class-leading silence; Immersive Audio spatial mode |\n| **Apple AirPods Max (USB-C)** | Apple Ecosystem Users | 20 hours | $549 | Seamless device switching; unmatched transparency mode |\n| **Sennheiser Momentum 4** | Battery Life & Sound Quality | 60 hours | $349 | Audiophile-grade tuning; massive multi-day battery |\n| **Bowers & Wilkins Px7 S2e** | Luxury Build & Clarity | 30 hours | $399 | Premium fabric/aluminum finish; detailed soundstage |\n| **Anker Soundcore Space One Pro** | Best Budget / Value | 40 hours | $199 | Collapsible FlexiCurve design; strong ANC under $200 |\n\n---\n\n### Top Picks Breakdown\n\n*   **Sony WH-1000XM6 (Best Overall):** Sony refined its flagship formula by reintroducing a foldable design while boosting high-frequency noise suppression. It supports multipoint Bluetooth, <Expansion term=\"LDAC\">Sony's high-resolution Bluetooth audio codec.</Expansion>, and adaptive sound control that adjusts ANC based on your location and activity.\n*   **Bose QuietComfort Ultra (Best Pure ANC):** If your top priority is erasing airplane cabin roar or office chatter, Bose remains the gold standard. Its lightweight clamping force makes it the easiest pair to wear on long-haul flights, though its 24-hour battery trails Sony and Sennheiser.\n*   **Apple AirPods Max USB-C (Best for iPhone/Mac):** While heavier than plastic competitors and still lacking a true power-off button, the USB-C AirPods Max offer effortless ecosystem pairing, spatial audio with head tracking, and the most natural-sounding transparency mode on the market.\n*   **Sennheiser Momentum 4 Wireless (Best Battery & Sound):** With a staggering 60-hour battery life, you only need to charge these once or twice a month. Their neutral, punchy acoustic profile outperforms Sony and Bose for pure music listening, though the ANC is a step behind Bose.\n*   **Anker Soundcore Space One Pro (Best Value):** At half the price of flagship models, Soundcore delivers roughly 85% of their noise-cancelling performance, an ultra-compact folding mechanism, and customizable EQ settings via its companion app.",
-  "citations": [],
+  "answer": "The Sony WH-1000XM6 are the best overall noise-cancelling headphones in 2026, balancing top-tier <Expansion term=\"ANC\">Active noise cancellation technology that uses microphones and inverted sound waves to block external noise.</Expansion>, detailed studio-style sound, and strong call quality at a mainstream flagship price (~$348–$399).\n\n<Image alt=\"Sony WH-1000XM6 wireless over-ear noise-cancelling headphones\" caption=\"Sony WH-1000XM6: Best Overall\" src=\"image_agent_tag_1247414199511592754\"/>\n\n---\n\n### Top Noise-Cancelling Picks by Category\n\n| Category | Model | Approx. Price | Key Strengths & Trade-offs |\n| :--- | :--- | :--- | :--- |\n| Best Overall | Sony WH-1000XM6 | $350 – $400 | Class-leading noise cancellation, spacious and accurate sound, great call quality, and 30-hour battery life. Bulky carrying case and no USB-C audio. |\n| Best for Comfort | Bose QuietComfort Ultra (2nd Gen) | $350 – $380 | Plush earcups and gentle clamping force ideal for long flights; rivals Sony in blocking voices and engine rumble, plus supports lossless USB-C audio. |\n| Best for Apple Users | Apple AirPods Max 2 | $549 | Powered by the H2 chip with unmatched ANC on iOS, head-tracked Spatial Audio, and Live Translation. Heavy (386g), 20-hour battery, and limited features on Android. |\n| Best Battery & Sound | Sennheiser Momentum 5 Wireless | $400 | Clean, dynamic bass with natural mids, replaceable battery, and an impressive 57-hour battery life. ANC is much improved over the Momentum 4, though slightly behind Sony and Bose. |\n| Best Luxury / No-Compromise | Sony 1000X THE COLLEXION | $648 | Upgrades the XM6 platform with premium materials, a wider soundstage, and versatile cinema/spatial modes for movies and gaming. |\n| Best Value (~$200) | Sony WH-1000XM4 / Soundcore Space 2 Pro | $195 – $200 | The XM4 remains a classic with reliable ANC and warm sound; Anker's Space 2 Pro offers standout call clarity and strong ANC for the price. |\n| Best Budget (<$150) | Sony WH-CH730N / Nothing Headphone (a) | $110 – $150 | Lightweight builds with 50+ hour battery life and solid everyday noise reduction. |\n\n---\n\n### How to Choose\n\n*   For frequent flyers and all-day wear: Choose the Bose QuietComfort Ultra (2nd Gen). The deeper earcups prevent ear fatigue better than the Sony XM6, and its folding design packs down compactly.\n*   For iPhone, iPad, and Mac ecosystems: Choose the AirPods Max 2 if you want seamless device switching, Conversation Awareness, and the strongest noise cancellation on iOS—provided you don't mind the higher weight and 20-hour battery.\n*   For music purists: Look at the Sennheiser Momentum 5 for balanced tuning and marathon battery life, or the Bowers & Wilkins Px7 S3 ($440) if you prioritize rich acoustic detail over maximum silence.",
+  "answer_markdown": "The **Sony WH-1000XM6** are the best overall noise-cancelling headphones in 2026, balancing top-tier <Expansion term=\"ANC\">Active noise cancellation technology that uses microphones and inverted sound waves to block external noise.</Expansion>, detailed studio-style sound, and strong call quality at a mainstream flagship price (~$348–$399).\n\n<Image alt=\"Sony WH-1000XM6 wireless over-ear noise-cancelling headphones\" caption=\"Sony WH-1000XM6: Best Overall\" src=\"image_agent_tag_1247414199511592754\"/>\n\n---\n\n### Top Noise-Cancelling Picks by Category\n\n| Category | Model | Approx. Price | Key Strengths & Trade-offs |\n| :--- | :--- | :--- | :--- |\n| **Best Overall** | **Sony WH-1000XM6** | $350 – $400 | Class-leading noise cancellation, spacious and accurate sound, great call quality, and 30-hour battery life. Bulky carrying case and no USB-C audio. |\n| **Best for Comfort** | **Bose QuietComfort Ultra (2nd Gen)** | $350 – $380 | Plush earcups and gentle clamping force ideal for long flights; rivals Sony in blocking voices and engine rumble, plus supports lossless USB-C audio. |\n| **Best for Apple Users** | **Apple AirPods Max 2** | $549 | Powered by the H2 chip with unmatched ANC on iOS, head-tracked Spatial Audio, and Live Translation. Heavy (386g), 20-hour battery, and limited features on Android. |\n| **Best Battery & Sound** | **Sennheiser Momentum 5 Wireless** | $400 | Clean, dynamic bass with natural mids, replaceable battery, and an impressive 57-hour battery life. ANC is much improved over the Momentum 4, though slightly behind Sony and Bose. |\n| **Best Luxury / No-Compromise** | **Sony 1000X THE COLLEXION** | $648 | Upgrades the XM6 platform with premium materials, a wider soundstage, and versatile cinema/spatial modes for movies and gaming. |\n| **Best Value (~$200)** | **Sony WH-1000XM4** / **Soundcore Space 2 Pro** | $195 – $200 | The XM4 remains a classic with reliable ANC and warm sound; Anker's Space 2 Pro offers standout call clarity and strong ANC for the price. |\n| **Best Budget (<$150)** | **Sony WH-CH730N** / **Nothing Headphone (a)** | $110 – $150 | Lightweight builds with 50+ hour battery life and solid everyday noise reduction. |\n\n---\n\n### How to Choose\n\n*   **For frequent flyers and all-day wear:** Choose the **Bose QuietComfort Ultra (2nd Gen)**. The deeper earcups prevent ear fatigue better than the Sony XM6, and its folding design packs down compactly.\n*   **For iPhone, iPad, and Mac ecosystems:** Choose the **AirPods Max 2** if you want seamless device switching, Conversation Awareness, and the strongest noise cancellation on iOS—provided you don't mind the higher weight and 20-hour battery.\n*   **For music purists:** Look at the **Sennheiser Momentum 5** for balanced tuning and marathon battery life, or the **Bowers & Wilkins Px7 S3** ($440) if you prioritize rich acoustic detail over maximum silence.",
+  "citations": [
+    {
+      "url": "https://www.whathifi.com/best-buys/headphones/best-noise-cancelling-headphones",
+      "title": "Best noise-cancelling headphones 2026 – 5 awesome ... - What Hi-Fi?",
+      "snippet": "* 1. Sony WH-1000XM6. What Hi-Fi? Awards winner. Sony's flagship wireless headphones are fabulous all-rounders and set a new benchmark. Our expert review: Speci...",
+      "domain": "whathifi.com",
+      "attribution": "What Hi-Fi?",
+      "start_index": 0,
+      "end_index": 338,
+      "matched_text": "The Sony WH-1000XM6 are the best overall noise-cancelling headphones in 2026, balancing top-tier <Expansion term=\"ANC\">Active noise cancellation technology that uses microphones and inverted sound waves to block external noise.</Expansion>, detailed studio-style sound, and strong call quality at a mainstream flagship price (~$348–$399)."
+    },
+    {
+      "url": "https://recordingnow.com/blog/best-noise-cancelling-headphones/",
+      "title": "Best Noise Cancelling Headphones 2026 (50+ Tested!)",
+      "snippet": "* Bose New QuietComfort Ultra Bluetooth Headphones (2nd Gen)",
+      "domain": "recordingnow.com",
+      "attribution": "RecordingNOW.com",
+      "start_index": 2181,
+      "end_index": 2226,
+      "matched_text": "Choose the Bose QuietComfort Ultra (2nd Gen)."
+    },
+    {
+      "url": "https://www.techradar.com/audio/wireless-headphones/i-tested-four-of-the-best-wireless-noise-canceling-headphones-in-2026-and-theres-only-one-pair-id-buy-on-black-friday",
+      "title": "I tested four of the best wireless noise-canceling headphones in",
+      "snippet": "Also, the Conversation Awareness perk (pipe up and the music pipes down and transparency kicks in, so you'll hear whatever was just said to you) is a winner all...",
+      "domain": "techradar.com",
+      "attribution": "TechRadar",
+      "start_index": 2379,
+      "end_index": 2573,
+      "matched_text": "Choose the AirPods Max 2 if you want seamless device switching, Conversation Awareness, and the strongest noise cancellation on iOS—provided you don't mind the higher weight and 20-hour battery."
+    },
+    {
+      "url": "https://www.cnet.com/tech/mobile/best-noise-canceling-headphones/",
+      "title": "Best Noise Cancelling Headphones of 2026 - CNET",
+      "snippet": "Bowers & Wilkins PX7 S3. $440 at Amazon. Bottom Line. 8.8. Why I like themBowers & Wilkins PX7 S3 may not be the company's flagship headphones (the new PX8 S2 ...",
+      "domain": "cnet.com",
+      "attribution": "CNET",
+      "start_index": 2597,
+      "end_index": 2776,
+      "matched_text": "Look at the Sennheiser Momentum 5 for balanced tuning and marathon battery life, or the Bowers & Wilkins Px7 S3 ($440) if you prioritize rich acoustic detail over maximum silence."
+    }
+  ],
   "search_results": [
     {
       "url": "https://recordingnow.com/blog/best-noise-cancelling-headphones/",
       "title": "Best Noise Cancelling Headphones 2026 (50+ Tested!)",
       "snippet": null,
       "domain": "recordingnow.com",
+      "attribution": "RecordingNOW.com",
+      "cited": true
+    },
+    {
+      "url": "https://www.reddit.com/r/SonyHeadphones/comments/1rtlj4f/best_noise_cancelling_headphones_to_buy_in_2026/",
+      "title": "Best Noise Cancelling Headphones to Buy In 2026? (Price, Sound)",
+      "snippet": null,
+      "domain": "reddit.com",
       "attribution": null,
       "cited": false
     },
@@ -17,40 +66,32 @@
       "title": "Best Noise Cancelling Headphones of 2026 - CNET",
       "snippet": null,
       "domain": "cnet.com",
-      "attribution": null,
-      "cited": false
+      "attribution": "CNET",
+      "cited": true
+    },
+    {
+      "url": "https://www.whathifi.com/best-buys/headphones/best-noise-cancelling-headphones",
+      "title": "Best noise-cancelling headphones 2026 – 5 awesome ... - What Hi-Fi?",
+      "snippet": null,
+      "domain": "whathifi.com",
+      "attribution": "What Hi-Fi?",
+      "cited": true
     },
     {
       "url": "https://www.techradar.com/audio/wireless-headphones/i-tested-four-of-the-best-wireless-noise-canceling-headphones-in-2026-and-theres-only-one-pair-id-buy-on-black-friday",
       "title": "I tested four of the best wireless noise-canceling headphones in",
       "snippet": null,
       "domain": "techradar.com",
-      "attribution": null,
-      "cited": false
-    },
-    {
-      "url": "https://mashable.com/roundup/best-headphones-expert-tested-reviewed-2026",
-      "title": "8 best headphones of 2026, tested by our experts - Mashable",
-      "snippet": null,
-      "domain": "mashable.com",
-      "attribution": null,
-      "cited": false
-    },
-    {
-      "url": "https://www.cnn.com/cnn-underscored/reviews/the-best-noise-canceling-headphones",
-      "title": "Best noise-canceling headphones of 2026, tried and tested - CNN",
-      "snippet": null,
-      "domain": "cnn.com",
-      "attribution": null,
-      "cited": false
+      "attribution": "TechRadar",
+      "cited": true
     }
   ],
   "source_domains": [
     "cnet.com",
-    "cnn.com",
-    "mashable.com",
     "recordingnow.com",
-    "techradar.com"
+    "reddit.com",
+    "techradar.com",
+    "whathifi.com"
   ],
   "images": [],
   "web_search_triggered": true,
@@ -59,9 +100,9 @@
   "conversation_id": null,
   "message_id": null,
   "country": "US",
-  "answer_length": 2622,
-  "citation_count": 0,
-  "latency_ms": 42423,
+  "answer_length": 2776,
+  "citation_count": 4,
+  "latency_ms": 30798,
   "created_utc": null,
   "created_at": null
 }

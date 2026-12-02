@@ -154,7 +154,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/ask.mjs) · [cURL](examples/curl/ask.sh) · [Output sample](output-samples/ask.json) (7 KB)
+[Node.js](examples/nodejs/ask.mjs) · [cURL](examples/curl/ask.sh) · [Output sample](output-samples/ask.json) (10 KB)
 
 ### Measure brand visibility in an answer
 
@@ -196,7 +196,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/brand-visibility.mjs) · [cURL](examples/curl/brand-visibility.sh) · [Output sample](output-samples/brand-visibility.json) (4 KB)
+[Node.js](examples/nodejs/brand-visibility.mjs) · [cURL](examples/curl/brand-visibility.sh) · [Output sample](output-samples/brand-visibility.json) (8 KB)
 
 ## Example output
 
@@ -205,8 +205,29 @@ A real response from `GET /v1/gemini/ask`, trimmed to the first items of each li
 ```json
 {
   "prompt": "What are the best noise cancelling headphones in 2026?",
-  "answer": "The Sony WH-1000XM6 and Bose QuietComfort Ultra Headphones lead the noise-cancelling headphone market in 2026, with Sony offering the best overall balance of features and battery life, and Bose delivering unmatched activ…",
-  "citations": []
+  "answer": "The Sony WH-1000XM6 are the best overall noise-cancelling headphones in 2026, balancing top-tier <Expansion term=\"ANC\">Active noise cancellation technology that uses microphones and inverted sound waves to block external…",
+  "citations": [
+    {
+      "url": "https://www.whathifi.com/best-buys/headphones/best-noise-cancelling-headphones",
+      "title": "Best noise-cancelling headphones 2026 – 5 awesome ... - What Hi-Fi?",
+      "snippet": "* 1. Sony WH-1000XM6. What Hi-Fi? Awards winner. Sony's flagship wireless headphones are fabulous all-rounders and set a new benchmark. Our expert review: Speci...",
+      "domain": "whathifi.com",
+      "attribution": "What Hi-Fi?",
+      "start_index": 0,
+      "end_index": 338,
+      "matched_text": "The Sony WH-1000XM6 are the best overall noise-cancelling headphones in 2026, balancing top-tier <Expansion term=\"ANC\">Active noise cancellation technology that uses microphones and inverted sound waves to block external…"
+    },
+    {
+      "url": "https://recordingnow.com/blog/best-noise-cancelling-headphones/",
+      "title": "Best Noise Cancelling Headphones 2026 (50+ Tested!)",
+      "snippet": "* Bose New QuietComfort Ultra Bluetooth Headphones (2nd Gen)",
+      "domain": "recordingnow.com",
+      "attribution": "RecordingNOW.com",
+      "start_index": 2181,
+      "end_index": 2226,
+      "matched_text": "Choose the Bose QuietComfort Ultra (2nd Gen)."
+    }
+  ]
 }
 ```
 
